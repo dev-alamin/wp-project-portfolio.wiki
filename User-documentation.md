@@ -60,6 +60,8 @@ The WP Project Portfolio plugin provides a custom page template that you can use
 2. Assign the "Portfolio Project" template to the page.
 3. Publish the page.
 
+![Frontend Screenshot Placeholder](https://awesomedigitalsolution.com/wp-portfolio-project/wp-content/uploads/2023/08/wppp-fronend-ss.png)
+
 ### Customizing Project Display
 
 You can customize the way projects are displayed by adjusting settings in the plugin options. These settings include:
@@ -71,6 +73,8 @@ You can customize the way projects are displayed by adjusting settings in the pl
 - Show Filter Option
 - Show Numbers
 - Show Gallery Thumbnail
+
+![Backend Screenshot Placeholder](https://awesomedigitalsolution.com/wp-portfolio-project/wp-content/uploads/2023/08/wppp-backend-ss.png)
 
 ### Sorting and Filtering Projects
 
