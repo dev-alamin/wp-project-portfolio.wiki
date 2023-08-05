@@ -17,6 +17,7 @@ Welcome to the WP Project Portfolio plugin documentation! This guide will help y
     - Customizing Project Display
     - Sorting and Filtering Projects
     - Load More Button
+    - Using the Shortcode
 
 3. **Customization**
     - Portfolio Settings
@@ -79,6 +80,10 @@ You can sort and filter projects based on categories using interactive buttons. 
 
 The "Load More" button allows you to load additional projects without refreshing the page. Clicking the button will fetch and display more projects, enhancing user experience.
 
+### Using the Shortcode
+
+The WP Project Portfolio plugin also provides a shortcode that you can use to display projects on any page or post. Simply use the `[wp_project_portfolio]` shortcode, and the plugin will render the projects for you.
+
 ## 3. Customization
 
 ### Portfolio Settings
@@ -116,8 +121,6 @@ You can export your project and category data to an XML file. This export functi
 ### Importing Data
 
 The WP Project Portfolio plugin does not directly provide importing functionality. However, you can use the exported XML file to manually import data to another WordPress installation by utilizing built-in WordPress import tools.
-
----
 
 Congratulations! You've successfully set up and configured the WP Project Portfolio plugin. If you have any questions or need further assistance, feel free to reach out to our support team or consult the plugin's documentation.
 
