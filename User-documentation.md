@@ -1,7 +1,3 @@
-Certainly! Here's a user documentation for your WP Project Portfolio plugin. This document covers the various features and customization options of your plugin, including the hooks and filters used.
-
----
-
 # WP Project Portfolio Plugin User Documentation
 
 ## Introduction
